@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: "Poppins", sans-serif;
+     letter-spacing: 0.3px;
+}
+body{
+     background-color: #13131B;
+}
+.flex-wrapper{
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: center;
+     flex-direction: column;
+     padding: 50px;
+}
+input[type='checkbox']{
+     height: 25px;
+     width: 25px;
+     border-radius: 3px;
+     border: 1px solid white;
+     transition: all 0.2s ease-in-out;
+     -webkit-appearance: none;
+     content: "";
+}
+input[type='checkbox']:checked{
+     -webkit-appearance: none;
+     background-color: white;
+}
+input:checked::after{
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: center;
+     content: '✓';
+     font-size: 20px;
+     font-weight: 900;
+}
+button{
+     cursor: pointer;
+}
+
+
+/* Navbar */
+.navbar{
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: space-around;
+     width: 100%;
+}
+.navbar button{
+     background: #2B2B37;
+     padding: 10px;
+     border-radius: 8px;
+     border: none;
+}
+.navbar button i{
+     color: white;
+     font-size: 30px;
+}
+
+
+
+/* Header */
+header{
+     margin-top: 80px;
+     margin-bottom: 20px;
+}
+header h1{
+     color: white;
+     font-size: 70px;
+     text-align: center;
+}
+span{
+     display: block;
+}
+
+
+
+/* Input Container */
+.input-container{
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: center;
+     flex-direction: column;
+     color: white;
+     gap: 20px;
+}
+.input-container textarea{
+     border: 2px solid #2B2B35;
+     background-color: #22222C;
+     padding: 10px 20px;
+     border-radius: 8px;
+     color: white;
+     outline: none;
+     font-size: 20px;
+     resize: none;
+}
+.input-container textarea:focus{
+     border: 2px solid #D3A1FA;
+}
+.input-options{
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: center;
+     align-self: baseline;
+     gap: 20px;
+}
+.input-options div{
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+}
+.input-options input[type='number']{
+     display: none;
+     height: 30px;
+     width: 50px;
+     background: none;
+     border: 1px solid white;
+     border-radius: 3px;
+     color: white;
+     font-size: 18px;
+     letter-spacing: 2px;
+     transition: all 0.2s ease-in-out;
+     padding: 5px;
+}
+
+
+
+/* Output Container */
+.output-container{
+     display: flex;
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: center;
+     gap: 20px;
+     color: white;
+     margin: 50px 0;
+}
+.output-card{
+     display: flex;
+     flex-wrap: wrap;
+     /* align-items: center; */
+     justify-content: center;
+     flex-direction: column;
+     background-color: red;
+     padding: 30px;
+     padding-right: 155px;
+     color: black;
+     border-radius: 8px;
+}
+.output-card:first-child{
+     background: #D3A1FA url("./images/pattern1.svg") right no-repeat;
+     background-size: 50%;
+     background-position: 220px 0px;
+}
+.output-card:nth-child(2){
+     background: #FF9F00 url("./images/pattern2.svg") right no-repeat;
+     background-size: 60%;
+     background-position: 160px 0px;
+}
+.output-card:last-child{
+     background: #FF8159 url("./images/pattern3.svg") right no-repeat;
+     background-size: 52%;
+     background-position: 200px 0px;
+}
+.output-card h1{
+     font-size: 65px;
+     font-weight: 550;
+}
+.output-card p{
+     font-size: 20px;
+     letter-spacing: 1px;
+}

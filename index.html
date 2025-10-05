@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <link rel="stylesheet" href="./style.css">
+     <script src="https://kit.fontawesome.com/392ee53866.js" crossorigin="anonymous"></script>
+</head>
+<body>
+     <div class="flex-wrapper">
+          <!-- Navbar -->
+          <nav class="navbar">
+               <div>
+                    <img src="./images/logo-dark-theme.svg" alt="Logo" />
+                    <h1></h1>
+               </div>
+               <div>
+                    <button>
+                         <i class="fa-regular fa-sun"></i>
+                    </button>
+               </div>
+          </nav>
+
+          <!-- Header -->
+          <header>
+               <h1>
+                    <span>Analyze your text</span>
+                    <span>in real-time.</span>
+               </h1>
+          </header>
+
+
+          <!-- Input Container -->
+          <div class="input-container">
+               <textarea name="" id="userInput" cols="60" rows="7" placeholder="Start typing here or paste your text..."></textarea>
+               <div class="input-options">
+                    <div>
+                         <input type="checkbox" id="exclude-space">
+                         <label for="exclude-space">Exclude Spaces</label>
+                    </div>
+                    <div>
+                         <input type="checkbox" id="char-checkbox">
+                         <label for="char-checkbox">Set Character Limit</label>
+                         <input type="number" id="char-limit">
+                    </div>
+               </div>
+          </div>
+
+
+          <!-- Output Container -->
+          <div class="output-container">
+               <div class="output-card">
+                    <h1 id="total-char">0</h1>
+                    <p>Total Characters</p>
+               </div>
+               <div class="output-card">
+                    <h1 id="word-count">0</h1>
+                    <p>Word Count</p>
+               </div>
+               <div class="output-card">
+                    <h1 id="sentence-count">0</h1>
+                    <p>Sentence Count</p>
+               </div>
+          </div>
+     </div>
+     <script src="./script.js"></script>
+</body>
+</html>
